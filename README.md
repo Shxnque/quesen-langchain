@@ -2,7 +2,11 @@
 
 > Deterministic **AI agent authorization & governance** (a portable decision + authority + evidence layer) as LangChain `BaseTool`s — PASS/REVIEW/BLOCK/SKIP with reason codes + replayable receipts. **Integrate in under 5 minutes.**
 
-**Status:** v0.3.0 · tracks Quesen engine v1.10.0 (TSC v2 firewall) · requires `quesen-sdk>=0.4.1`.
+**Status:** v0.5.1 · requires `quesen-sdk>=0.6.0` · the hosted engine is 1.11.0 (TSC v2 firewall, execution grants).
+
+> This wrapper returns a decision for the agent to follow. To make an executor enforce it, use
+> the grant helpers in `quesen_sdk.grants` (`request_grant`, `run_with_grant`); the wrapper does
+> not consume grants itself yet.
 **Developer portal:** https://senueren.co.za/quesen · **Source:** https://github.com/Shxnque/quesen
 
 ---
